@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "FRONTEND",
-    "slug": "FRONTEND",
+    "name": "LinkUp",
+    "slug": "LinkUp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "frontend",
+    "scheme": "LinkUp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
